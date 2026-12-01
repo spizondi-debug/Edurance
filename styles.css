@@ -128,11 +128,7 @@ header { position: sticky; top: 0px; z-index: 20; background: rgba(255, 255, 255
 
 .benefit-card { padding: 25px; border: 1px solid var(--line); border-radius: 22px; background: var(--soft); }
 
-.benefit-number { width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 20px; border-radius: 12px; color: rgb(255, 255, 255); background: var(--purple); font-size: 0.86rem; font-weight: 900; }
-
-.benefit-card:nth-child(2) .benefit-number { color: rgb(22, 57, 7); background: var(--green); }
-
-.benefit-card:nth-child(3) .benefit-number { color: rgb(255, 255, 255); background: var(--teal); }
+.benefit-icon { display: block; width: 32px; height: 32px; margin-bottom: 20px; color: var(--purple); }
 
 .benefit-card p { margin: 0px; font-size: 0.9rem; }
 
