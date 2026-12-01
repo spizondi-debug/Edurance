@@ -25,9 +25,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="styles.css?v=20261201benefit-icons">
-  <link rel="stylesheet" href="home.css?v=20261201open-layout">
 </head>
-<body class="homepage">
+<body>
   <header>
     <div class="shell nav">
       <a class="brand" href="#home" aria-label="EduRance home">
@@ -49,7 +48,17 @@
       <div class="shell hero-grid">
         <div class="hero-copy">
           <span class="eyebrow">Free for Grade 8–12 learners in South Africa</span>
-          <h1 class="h1-long">Know your APS.<br>Find your course.<br><span>Get funded.</span></h1>
+          <h1 class="h1-long hero-rotator" aria-label="Know your APS. Find your course. Get funded.">
+            <span class="hl is-active">Know your APS. Find your course. <span>Get funded.</span></span>
+            <span class="hl" aria-hidden="true">Your marks. Your options. <span>Your plan.</span></span>
+            <span class="hl" aria-hidden="true">Find bursaries <span>before they close.</span></span>
+            <span class="hl" aria-hidden="true">Study smarter with <span>past papers and AI help.</span></span>
+            <span class="hl" aria-hidden="true">Apply for NSFAS <span>the right way.</span></span>
+            <span class="hl" aria-hidden="true">Is your APS enough? <span>Find out in 1 minute.</span></span>
+            <span class="hl" aria-hidden="true">NSFAS, bursaries and learnerships, <span>all in one place.</span></span>
+            <span class="hl" aria-hidden="true">Choose Grade 10 subjects <span>that open doors.</span></span>
+            <span class="hl" aria-hidden="true">Free for every learner, <span>on any phone.</span></span>
+          </h1>
           <p>EduRance helps learners calculate their APS, see which courses they qualify for, discover careers that suit them and study smarter with AI tutors, past papers and mock exams, with goals, badges and deadline reminders to keep them on track.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#how-it-works">Explore EduRance</a>
@@ -105,23 +114,21 @@
           </video>
           <div class="video-caption" id="video-description"><strong>Watch: EduRance in two minutes</strong><span>How learners check their APS, practise for exams and find funding.</span></div>
         </div>
-        <div class="benefit-editorial">
-          <div class="benefit-intro"><span class="eyebrow">Make your next move</span><h2>A little direction.<br>A world of possibility.</h2><p>Start where you are. Build confidence in your subjects, understand your options and take the next step.</p></div>
-          <div class="benefit-list">
-          <article class="benefit-row">
+        <div class="benefit-grid">
+          <article class="benefit-card">
             <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <path d="M12 5.5C9 3.5 5.5 3 2 4v15c3.5-1 7-.5 10 1.5M12 5.5c3-2 6.5-2.5 10-1.5v15c-3.5-1-7-.5-10 1.5V5.5Z"></path>
               <path d="M5.5 8.5c1-.1 2 .1 3 .5m7 0c1-.4 2-.6 3-.5M5.5 12c1-.1 2 .1 3 .5m7 0c1-.4 2-.6 3-.5"></path>
             </svg>
             <h3>Study with direction</h3><p>Practise every subject with unlimited questions, DBE past papers, auto-marked assessments and mock exams that adapt to your last score.</p>
           </article>
-          <article class="benefit-row">
+          <article class="benefit-card">
             <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <path d="M3 3v18h18M7 14l4-4 4 3 6-7M17 6h4v4"></path>
             </svg>
             <h3>See your progress</h3><p>Track your marks and APS over time, set goals, earn XP and badges, and see exactly which subjects to focus on next.</p>
           </article>
-          <article class="benefit-row">
+          <article class="benefit-card">
             <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <circle cx="12" cy="12" r="9"></circle>
               <path d="m16.5 7.5-3 6-6 3 3-6 6-3Z"></path>
@@ -129,9 +136,61 @@
             <h3>Find what comes next</h3><p>Match your marks to university and college courses, and discover bursaries, learnerships, internships and careers you qualify for.</p>
           </article>
         </div>
+        <div class="tour-heading"><h3>Take a look inside the app</h3><p>The dashboard, goals, badges, subject marks and matched opportunities, as a learner sees them.</p></div>
+        <div class="visual">
+          <section class="product-tour" aria-roledescription="carousel" aria-label="EduRance platform product tour" tabindex="0">
+            <div class="tour-window">
+              <div class="tour-browser" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span class="preview-label">Platform preview</span></div>
+              <div class="tour-viewport">
+                <div class="tour-track" >
+                  <article class="tour-slide" aria-label="1 of 6: Main dashboard" aria-hidden="false">
+                    <div class="dashboard"><aside class="dash-nav" aria-hidden="true"><div class="dash-brand">E</div><span class="active"></span><span></span><span></span><span></span><span></span></aside><div class="dash-main">
+                      <div class="dash-head"><div><span class="dash-kicker">Good morning, Lindiwe</span><p class="dash-title">Your learning dashboard</p></div><span class="dash-avatar">LM</span></div>
+                      <div class="metric-grid"><div class="metric"><small>Current APS</small><b>32</b></div><div class="metric"><small>Study streak</small><b>8 days</b></div><div class="metric"><small>Readiness</small><b>72%</b></div></div>
+                      <div class="dash-panels"><div class="dash-panel dark"><span class="dash-kicker" style="color:#bdf29c">Continue learning</span><h4>Mathematics practice</h4><p>Grade 11 · Trigonometry · 7 of 10 questions</p><div class="ui-progress" style="--value:72%"><i></i></div></div><div class="dash-panel"><h4>Coming up</h4><div class="lesson-list"><div class="lesson-row"><span class="lesson-icon">12</span><b>Bursary deadline</b><small>Oct</small></div><div class="lesson-row"><span class="lesson-icon">Q</span><b>Mock exam</b><small>Fri</small></div></div></div></div>
+                    </div></div>
+                  </article>
+                  <article class="tour-slide" aria-label="2 of 6: My goals" aria-hidden="true">
+                    <div class="dashboard"><aside class="dash-nav" aria-hidden="true"><div class="dash-brand">E</div><span></span><span class="active"></span><span></span><span></span><span></span></aside><div class="dash-main">
+                      <div class="dash-head"><div><span class="dash-kicker">Purpose into progress</span><p class="dash-title">My goals</p></div><span class="dash-avatar">3</span></div>
+                      <div class="dash-panels"><div class="dash-panel"><h4>Active goals</h4><div class="goal-list"><div class="goal-row"><div class="goal-top"><span>Raise Maths to 70%</span><span>72%</span></div><div class="ui-progress" style="--value:72%"><i></i></div></div><div class="goal-row"><div class="goal-top"><span>Study 4 hours every week</span><span>88%</span></div><div class="ui-progress" style="--value:88%"><i></i></div></div><div class="goal-row"><div class="goal-top"><span>Apply to three universities</span><span>40%</span></div><div class="ui-progress" style="--value:40%"><i></i></div></div></div></div><div class="dash-panel"><h4>Weekly activity</h4><div class="week-bars" aria-label="Weekly activity chart"><i style="--bar:42%"></i><i style="--bar:58%"></i><i class="active" style="--bar:78%"></i><i class="active" style="--bar:95%"></i><i style="--bar:64%"></i></div><p>4h 20m this week</p></div></div>
+                    </div></div>
+                  </article>
+                  <article class="tour-slide" aria-label="3 of 6: Achievements" aria-hidden="true">
+                    <div class="dashboard"><aside class="dash-nav" aria-hidden="true"><div class="dash-brand">E</div><span></span><span></span><span class="active"></span><span></span><span></span></aside><div class="dash-main">
+                      <div class="dash-head"><div><span class="dash-kicker">Celebrate every step</span><p class="dash-title">Achievements</p></div><span class="dash-avatar">7</span></div>
+                      <div class="badge-grid"><div class="achievement"><span class="achievement-icon">8</span><b>Consistency star</b><small>8-day streak</small></div><div class="achievement"><span class="achievement-icon">✓</span><b>Quiz master</b><small>Top score</small></div><div class="achievement"><span class="achievement-icon">↑</span><b>Fast finisher</b><small>Ahead of goal</small></div></div>
+                      <div class="certificate"><span class="certificate-mark">✓</span><span><strong>Career Discovery Assessment</strong><small>Results report ready · 18 September 2026</small></span></div><div class="dash-panel" style="margin-top:10px"><h4>Next milestone</h4><p>Complete two more mock exams to unlock the Exam Ready badge.</p><div class="ui-progress" style="--value:66%"><i></i></div></div>
+                    </div></div>
+                  </article>
+                  <article class="tour-slide" aria-label="4 of 6: Practice and assessments" aria-hidden="true">
+                    <div class="dashboard"><aside class="dash-nav" aria-hidden="true"><div class="dash-brand">E</div><span></span><span></span><span></span><span class="active"></span><span></span></aside><div class="dash-main">
+                      <div class="dash-head"><div><span class="dash-kicker">Keep practising</span><p class="dash-title">Practice &amp; assessments</p></div><span class="dash-avatar">5</span></div>
+                      <div class="course-list"><div class="course-row"><span class="course-dot"></span><span><b>Mathematics</b><small>Mock exam · Paper 1 · adapted to your level</small></span><span class="score">72%</span></div><div class="course-row"><span class="course-dot"></span><span><b>Physical Sciences</b><small>DBE past paper · November · memo included</small></span><span class="score">64%</span></div><div class="course-row"><span class="course-dot"></span><span><b>Life Sciences</b><small>Practice · Genetics · 12 questions</small></span><span class="score">33%</span></div></div><div class="dash-panel" style="margin-top:10px"><h4>Assessment ready</h4><p>English Home Language · 10 questions · approximately 12 minutes</p></div>
+                    </div></div>
+                  </article>
+                  <article class="tour-slide" aria-label="5 of 6: Progress analytics" aria-hidden="true">
+                    <div class="dashboard"><aside class="dash-nav" aria-hidden="true"><div class="dash-brand">E</div><span></span><span></span><span></span><span></span><span class="active"></span></aside><div class="dash-main">
+                      <div class="dash-head"><div><span class="dash-kicker">See what is improving</span><p class="dash-title">Progress analytics</p></div><span class="dash-avatar">↑</span></div>
+                      <div class="metric-grid"><div class="metric"><small>Study time</small><b>18.5h</b></div><div class="metric"><small>Avg. mark</small><b>71%</b></div><div class="metric"><small>APS change</small><b>+4</b></div></div><div class="dash-panel"><h4>Subject performance</h4><div class="analytics"><div class="analytics-row"><span>Life Sciences</span><div class="ui-progress" style="--value:82%"><i></i></div><b>82</b></div><div class="analytics-row"><span>English</span><div class="ui-progress" style="--value:76%"><i></i></div><b>76</b></div><div class="analytics-row"><span>Mathematics</span><div class="ui-progress" style="--value:64%"><i></i></div><b>64</b></div><div class="analytics-row"><span>Physical Sciences</span><div class="ui-progress" style="--value:68%"><i></i></div><b>68</b></div></div></div><div class="insight"><b>Your strength: Life Sciences</b><small>Focus next on Mathematics to reach the APS for your first-choice course.</small></div>
+                    </div></div>
+                  </article>
+                  <article class="tour-slide" aria-label="6 of 6: Opportunities" aria-hidden="true">
+                    <div class="dashboard"><aside class="dash-nav" aria-hidden="true"><div class="dash-brand">E</div><span class="active"></span><span></span><span></span><span></span><span></span></aside><div class="dash-main">
+                      <div class="dash-head"><div><span class="dash-kicker">Your next possibility</span><p class="dash-title">Matched opportunities</p></div><span class="dash-avatar">4</span></div>
+                      <div class="opportunity-list"><div class="opportunity"><span class="opp-icon">B</span><span><b>Engineering Bursary</b><small>Covers tuition · applications open</small></span><span class="match">94% match</span></div><div class="opportunity"><span class="opp-icon">C</span><span><b>BSc Computer Science</b><small>University course · meets your APS</small></span><span class="match">89% match</span></div><div class="opportunity"><span class="opp-icon">L</span><span><b>Electrical Learnership</b><small>12 months · paid workplace training</small></span><span class="match">82% match</span></div></div><div class="dash-panel dark" style="margin-top:10px"><h4>Build your opportunity profile</h4><p>Add your latest term marks to sharpen your matches.</p><div class="ui-progress" style="--value:80%"><i></i></div></div>
+                    </div></div>
+                  </article>
+                </div>
+              </div>
+            </div>
+            <div class="tour-footer"><div class="tour-copy" aria-live="polite"><strong>Main Dashboard</strong><span>Your learning at a glance</span></div><div class="tour-controls"><button class="tour-arrow tour-prev" type="button" aria-label="Previous dashboard">←</button><button class="tour-arrow tour-next" type="button" aria-label="Next dashboard">→</button></div>
+              <div class="tour-dots" aria-label="Choose a dashboard"><button class="tour-dot" type="button" aria-label="Show Main Dashboard" aria-current="true"></button><button class="tour-dot" type="button" aria-label="Show My Goals" aria-current="false"></button><button class="tour-dot" type="button" aria-label="Show Achievements" aria-current="false"></button><button class="tour-dot" type="button" aria-label="Show Practice and Assessments" aria-current="false"></button><button class="tour-dot" type="button" aria-label="Show Progress Analytics" aria-current="false"></button><button class="tour-dot" type="button" aria-label="Show Opportunities" aria-current="false"></button></div>
+            </div>
+          </section>
         </div>
         <section class="how-flow" id="journey" aria-labelledby="how-edurance-works">
-          <div class="flow-intro"><h3 id="how-edurance-works">How it works</h3><p>Five steps, from signing up to applying.</p><p class="flow-more"><a href="journey.html">See the full learning journey</a></p></div>
+          <div class="flow-intro"><h3 id="how-edurance-works">How it works</h3><p>Five steps, from signing up to applying.</p><p class="flow-more"><a href="journey.html">See every step in detail →</a></p></div>
           <div class="flow-steps">
             <article class="flow-step"><span>01</span><h4>Create a learner profile</h4><p>Add your grade, school, subjects, marks and goals.</p></article>
             <article class="flow-step"><span>02</span><h4>Follow a study plan</h4><p>Practise with past papers, mock exams, video lessons and AI tutors, guided by your Exam Coach plan.</p></article>
@@ -165,14 +224,24 @@
           </div>
           <a class="btn btn-primary platform-download-link" href="https://eduranceapp.com/downloads/index.html">Get EduRance free</a>
         </div>
-        <nav class="start-here" aria-label="Find your starting point">
-          <span class="eyebrow">Find your starting point</span>
-          <h3>What’s on your mind?</h3>
-          <a href="aps-calculator.html"><span>Where can my marks take me?</span><small>Calculate your APS</small></a>
-          <a href="matric-past-papers.html"><span>How can I prepare for exams?</span><small>Find past papers and memos</small></a>
-          <a href="what-can-i-study-with-my-aps.html"><span>What could I study?</span><small>Explore your course options</small></a>
-          <a href="bursaries-2027.html"><span>How will I fund my studies?</span><small>Explore bursaries and funding</small></a>
-        </nav>
+        <div class="workspace-card" aria-label="Example EduRance learner dashboard">
+          <div class="workspace-top">
+            <div class="workspace-user"><span class="avatar"></span><div><b>Welcome back</b><br><small>Grade 12 · APS 32</small></div></div>
+            <span class="icon i-green" style="margin:0;width:42px;height:42px">72%</span>
+          </div>
+          <div class="course-card">
+            <small>CONTINUE LEARNING</small>
+            <h3 style="font-size:1.45rem;margin:8px 0 0">Continue your study plan</h3>
+            <p>Pick up where you left off in your subjects.</p>
+            <div class="course-bar"><span></span></div>
+          </div>
+          <div class="workspace-tiles">
+            <div class="workspace-tile"><b>Practice</b><small>Strengthen understanding</small></div>
+            <div class="workspace-tile"><b>Mock exams</b><small>Test yourself under exam conditions</small></div>
+            <div class="workspace-tile"><b>Opportunities</b><small>Explore what comes next</small></div>
+            <div class="workspace-tile"><b>AI Tutor</b><small>Get help any time</small></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -204,10 +273,10 @@
       <div class="shell">
         <div class="guide-heading"><div><span class="eyebrow">The EduRance Guide</span><h2 id="guide-preview-title">Answers for the school years ahead.</h2></div><p>School news, study tips, subject choices, careers and funding in one place.</p></div>
         <div class="guide-news-grid">
-          <a class="guide-news-card" href="how-to-study-for-matric-exams.html"><span>Study &amp; exams</span><h3>How to study for matric exams</h3><p>Build a practical weekly plan and get more out of past papers.</p><b>Read the guide</b></a>
-          <a class="guide-news-card" href="how-to-choose-a-career-in-high-school.html"><span>Subjects &amp; careers</span><h3>Explore careers while you are in school</h3><p>Connect interests and subject choices to real routes after matric.</p><b>Read the guide</b></a>
-          <a class="guide-news-card" href="blog.html"><span>School news &amp; opportunities</span><h3>See all high school guides</h3><p>Find exam information, applications, bursaries and clear next steps.</p><b>Explore The Guide</b></a>
-          <a class="guide-news-card" href="matric-past-papers.html"><span>Study &amp; exams</span><h3>Find matric past papers and memos</h3><p>Use official DBE exam papers to practise, mark your work and target difficult topics.</p><b>Open the past paper guide</b></a>
+          <a class="guide-news-card" href="how-to-study-for-matric-exams.html"><span>Study &amp; exams</span><h3>How to study for matric exams</h3><p>Build a practical weekly plan and get more out of past papers.</p><b>Read the guide →</b></a>
+          <a class="guide-news-card" href="how-to-choose-a-career-in-high-school.html"><span>Subjects &amp; careers</span><h3>Explore careers while you are in school</h3><p>Connect interests and subject choices to real routes after matric.</p><b>Read the guide →</b></a>
+          <a class="guide-news-card" href="blog.html"><span>School news &amp; opportunities</span><h3>See all high school guides</h3><p>Find exam information, applications, bursaries and clear next steps.</p><b>Explore The Guide →</b></a>
+          <a class="guide-news-card" href="matric-past-papers.html"><span>Study &amp; exams</span><h3>Find matric past papers and memos</h3><p>Use official DBE exam papers to practise, mark your work and target difficult topics.</p><b>Open the past paper guide →</b></a>
         </div>
       </div>
     </section>
@@ -253,8 +322,47 @@
   
 
 
-
+<script>
+(function(){
+  var tour=document.querySelector('.product-tour'); if(!tour) return;
+  var track=tour.querySelector('.tour-track'),slides=[].slice.call(tour.querySelectorAll('.tour-slide')),
+      dots=[].slice.call(tour.querySelectorAll('.tour-dot')),copy=tour.querySelector('.tour-copy'),
+      info=[["Main Dashboard","Your learning at a glance"],["My Goals","Purpose into progress"],["Achievements","Celebrate every step"],
+            ["Practice and Assessments","Past papers, mock exams and practice"],["Progress Analytics","See what is improving"],
+            ["Opportunities","Courses, bursaries and learnerships matched to your marks"]],
+      i=0,timer=null,reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(n){
+    i=(n+slides.length)%slides.length;
+    track.style.transform='translateX('+(-100*i)+'%)';
+    slides.forEach(function(s,k){s.setAttribute('aria-hidden',k===i?'false':'true')});
+    dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false')});
+    copy.innerHTML='<strong>'+info[i][0]+'</strong><span>'+info[i][1]+'</span>';
+  }
+  function start(){ if(!reduce){ stop(); timer=setInterval(function(){go(i+1)},5000);} }
+  function stop(){ if(timer){clearInterval(timer);timer=null;} }
+  tour.querySelector('.tour-prev').addEventListener('click',function(){go(i-1);start()});
+  tour.querySelector('.tour-next').addEventListener('click',function(){go(i+1);start()});
+  dots.forEach(function(d,k){d.addEventListener('click',function(){go(k);start()})});
+  tour.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft'){go(i-1);start()} if(e.key==='ArrowRight'){go(i+1);start()} });
+  tour.addEventListener('mouseenter',stop); tour.addEventListener('mouseleave',start);
+  tour.addEventListener('focusin',stop); tour.addEventListener('focusout',start);
+  go(0); start();
+})();
+</script>
 <script src="assets/stats.js" defer></script>
-
+<script>
+(function(){
+  var h=document.querySelector('.hero-rotator'); if(!h) return;
+  var items=[].slice.call(h.querySelectorAll('.hl')), i=0, t;
+  function fit(){ var m=0; items.forEach(function(el){ el.style.position='static'; m=Math.max(m,el.offsetHeight); el.style.position=''; }); h.style.minHeight=m+'px'; }
+  function show(n){ items[i].classList.remove('is-active'); i=(n+items.length)%items.length; items[i].classList.add('is-active'); }
+  function start(){ stop(); if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; t=setInterval(function(){ show(i+1); },4500); }
+  function stop(){ if(t) clearInterval(t); }
+  h.addEventListener('mouseenter',stop); h.addEventListener('mouseleave',start);
+  document.addEventListener('visibilitychange',function(){ document.hidden?stop():start(); });
+  fit(); window.addEventListener('resize',fit); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+  start();
+})();
+</script>
 <script src="assets/mobile-menu.js" defer></script>
 </body></html>
