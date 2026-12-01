@@ -76,7 +76,7 @@ header { position: sticky; top: 0px; z-index: 20; background: rgba(255, 255, 255
 
 .trust-line span { display: inline-flex; align-items: center; gap: 8px; }
 
-.trust-line i { width: 9px; height: 9px; border-radius: 50%; background: var(--green); }
+.trust-line .trust-icon { width: 20px; height: 20px; flex: 0 0 20px; color: var(--purple); }
 
 .hero-mark { display: grid; place-items: center; min-height: 380px; padding: 48px; border: 1px solid rgba(255, 255, 255, 0.9); border-radius: 36px; background: rgba(255, 255, 255, 0.76); box-shadow: var(--shadow); backdrop-filter: blur(18px); }
 
