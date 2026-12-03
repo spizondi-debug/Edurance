@@ -26,72 +26,12 @@
   
   <link rel="stylesheet" href="styles.css?v=20260927mobile-menu">
 
-  <style>
-    /* The learner roadmap uses the public website's existing brand tokens. */
-    .page-journey .journey { padding: 64px 0 40px; overflow: visible; }
-    .roadmap-intro { max-width: 1000px; margin: 0 auto 36px; }
-    .roadmap-intro h1 { max-width: 870px; margin: 14px 0 20px; font-size: clamp(2.3rem, 4.7vw, 3.75rem); line-height: 1.08; letter-spacing: -.045em; }
-    .roadmap-intro h1 span { color: var(--purple); }
-    .roadmap-intro .roadmap-title { margin: 0 0 6px; color: var(--ink); font-size: 1.125rem; font-weight: 800; }
-    .roadmap-intro > p:not(.roadmap-title) { max-width: 710px; margin-bottom: 0; font-size: 1.0625rem; }
-    .roadmap-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 24px; }
-    .roadmap-actions .btn { box-shadow: none; }
-    .roadmap-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--purple); font-size: 1rem; font-weight: 800; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
-    .roadmap-link:hover { color: var(--purple-dark); }
-    .roadmap-guide { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; max-width: 1000px; margin: 0 auto 18px; padding-top: 26px; border-top: 1px solid var(--line); }
-    .roadmap-guide strong { font-size: 1rem; font-weight: 800; }
-    .roadmap-guide span { color: var(--muted); font-size: .875rem; }
-    .page-journey .lj { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .page-journey .lj > li { position: relative; display: block; min-width: 0; padding: 28px; border-radius: 20px; border: 1px solid var(--line); background: #fff; }
-    .page-journey .lj > li:nth-child(4n+2), .page-journey .lj > li:nth-child(4n+3) { background: #fff; border-color: var(--line); }
-    .page-journey .lj > li:nth-child(4), .page-journey .lj > li:nth-child(11), .page-journey .lj > li:nth-child(18) { background: #f5f0fc; border-color: #e4d8f5; }
-    .page-journey .lj > li:nth-child(7), .page-journey .lj > li:nth-child(13), .page-journey .lj > li:nth-child(16) { background: #edf9f8; border-color: #cbe9e7; }
-    .page-journey .lj > li:nth-child(3), .page-journey .lj > li:nth-child(8) { grid-column: 1 / -1; display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 22px; padding-right: 80px; background: #e8f7f6; border-color: #c2e7e5; align-items: start; }
-    .page-journey .lj > li.lj-wide { grid-column: 1 / -1; background: #f8fafc; border-color: var(--line); }
-    .page-journey .lj > li:first-child { color: #fff; background: var(--purple); border-color: var(--purple); }
-    .page-journey .lj-num { position: absolute; top: 25px; right: 26px; width: auto; height: auto; min-width: 34px; padding: 3px 8px; border-radius: 8px; background: #f1eafa; color: var(--purple); font-weight: 800; font-size: .875rem; line-height: 1.5; }
-    .page-journey .lj > li:nth-child(n) .lj-num { background: #f1eafa; color: var(--purple); }
-    .page-journey .lj > li:first-child .lj-num { background: rgba(255,255,255,.16); color: #fff; }
-    .roadmap-icon { display: block; width: 34px; height: 34px; margin-bottom: 22px; color: #087d7c; }
-    .page-journey .lj > li:nth-child(4) .roadmap-icon, .page-journey .lj > li:nth-child(8) .roadmap-icon, .page-journey .lj > li:nth-child(11) .roadmap-icon, .page-journey .lj > li:nth-child(18) .roadmap-icon { color: var(--purple); }
-    .page-journey .lj > li:first-child .roadmap-icon { color: #fff; }
-    .page-journey .lj > li:nth-child(3) .roadmap-icon, .page-journey .lj > li:nth-child(8) .roadmap-icon { margin: 2px 0 0; width: 42px; height: 42px; }
-    .page-journey .lj h2 { max-width: 100%; margin: 0 0 10px; color: inherit; font-size: clamp(1.2rem, 1.7vw, 1.4rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.3; overflow-wrap: break-word; }
-    .page-journey .lj p { color: #46536d; font-size: 1rem; line-height: 1.7; }
-    .page-journey .lj > li:first-child p { color: #fff; }
-    .roadmap-card-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; color: var(--purple); font-size: 1rem; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
-    .page-journey .lj > li:first-child .roadmap-card-link { color: #fff; }
-    .page-journey .lj-tags { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 28px; margin: 18px 0 0; padding-left: 20px; list-style: disc; }
-    .page-journey .lj-tags li { padding: 0 0 0 2px; border: 0; border-radius: 0; background: transparent; color: #46536d; font-size: 1rem; font-weight: 500; }
-    .page-journey .lj-tags li::marker { color: var(--purple); }
-    .page-journey a:focus-visible { outline: 3px solid #087d7c; outline-offset: 5px; border-radius: 4px; }
-    .page-journey .lj > li:first-child a:focus-visible { outline-color: #fff; }
-    .page-journey .cta-wrap { padding: 10px 0 60px; }
-    .page-journey .cta { max-width: 1000px; margin-inline: auto; padding: 36px; border-radius: 20px; }
-    .page-journey .cta::after { content: none; }
-    .page-journey .cta h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; }
-    @media (max-width: 700px) {
-      .page-journey .journey { padding-top: 38px; }
-      .roadmap-intro { margin-bottom: 28px; }
-      .roadmap-intro h1 { font-size: clamp(2.15rem, 7vw, 3rem); }
-      .roadmap-intro > p:not(.roadmap-title) { font-size: 1rem; }
-      .roadmap-guide { padding-top: 22px; }
-      .page-journey .lj { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-      .page-journey .lj > li { padding: 24px; border-radius: 18px; }
-      .page-journey .lj > li:nth-child(3), .page-journey .lj > li:nth-child(8) { display: block; padding: 24px; }
-      .page-journey .lj > li.lj-wide { grid-column: auto; }
-      .page-journey .lj-num { top: 22px; right: 22px; }
-      .page-journey .lj > li:nth-child(3) .roadmap-icon, .page-journey .lj > li:nth-child(8) .roadmap-icon { width: 34px; height: 34px; margin-bottom: 22px; }
-      .page-journey .lj h2 { font-size: 1.25rem; }
-      .page-journey .lj-tags { grid-template-columns: minmax(0, 1fr); gap: 9px; }
-      .page-journey .cta { padding: 28px; grid-template-columns: 1fr; gap: 22px; }
-      .page-journey .cta-wrap { padding-bottom: 28px; }
-      .roadmap-actions { align-items: flex-start; flex-direction: column; gap: 8px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .page-journey .btn { transition: none; } .page-journey .btn:hover { transform: none; } }
-  </style>
+  <link rel="stylesheet" href="assets/story-scroll.css?v=20261203">
+  <link rel="preload" as="image" href="assets/learner-story-1800.webp" imagesrcset="assets/learner-story-900.webp 900w, assets/learner-story-1800.webp 1800w" imagesizes="100vw" fetchpriority="high">
 </head>
+
 <body>
+  <a class="story-skip" href="#learner-steps">Skip to the learner journey</a>
   <header>
     <div class="shell nav">
       <a class="brand" href="index.html" aria-label="EduRance home">
@@ -108,43 +48,112 @@
     </div>
   </header>
 
-  <main class="page-journey">
-    <section class="journey" id="journey">
-      <div class="shell">
-        <div class="roadmap-intro">
-          <span class="eyebrow">A journey with direction</span>
-          <h1>Turn your potential<br>into a <span>plan.</span></h1>
-          <p class="roadmap-title">The complete EduRance learner journey</p>
-          <p>Every step a learner takes in EduRance, from creating a profile to finding and applying for opportunities.</p>
-          <div class="roadmap-actions">
-            <a class="btn btn-primary" href="https://eduranceapp.com">Open EduRance</a>
-            <a class="roadmap-link" href="aps-calculator.html">Try the free APS calculator</a>
+  <main class="page-story">
+    <section class="story-hero" aria-labelledby="story-title">
+      <div class="story-media" aria-hidden="true">
+        <img src="assets/learner-story-1800.webp" srcset="assets/learner-story-900.webp 900w, assets/learner-story-1800.webp 1800w" sizes="100vw" width="1942" height="809" alt="" fetchpriority="high" decoding="async">
+      </div>
+      <div class="shell story-hero-inner">
+        <div class="story-hero-copy">
+          <p class="story-hero-label">The EduRance learner journey</p>
+          <h1 id="story-title"><span>School today.</span><span>More possibilities</span><span>tomorrow.</span></h1>
+          <p class="story-hero-summary">Understand your marks. Find your direction. Take your next step.</p>
+          <div class="story-hero-actions">
+            <a class="btn story-open" href="https://eduranceapp.com">Open EduRance</a>
+            <a class="story-read" href="#learner-steps">Read all 18 steps</a>
           </div>
         </div>
-        <div class="roadmap-guide"><strong>Your learning roadmap</strong><span>18 steps, from your profile to your next opportunity</span></div>
-        <ol class="lj">
-          <li><span class="lj-num">01</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><div><h2>Create your learner profile</h2><p>Add your grade, subjects, marks, interests and future plans.</p><a class="roadmap-card-link" href="https://eduranceapp.com">Create your learner profile</a></div></li>
-          <li><span class="lj-num">02</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 10h1m3 0h1m3 0h.01M8 14h1m3 0h1m3 0h.01M8 18h1m3 0h1m3 0h.01"/></svg><div><h2>Calculate your APS score</h2><p>From Grade 10, enter your subject marks and EduRance calculates your Admission Point Score using the official rules: your best six subjects, excluding Life Orientation. Grade 8–9 learners get subject-choice guidance instead.</p><a class="roadmap-card-link" href="aps-calculator.html">Try the free APS calculator</a></div></li>
-          <li><span class="lj-num">03</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16M3 3c4-1 6 0 9 2 3-2 5-3 9-2v16c-4-1-6 0-9 2-3-2-5-3-9-2Z"/></svg><div><h2>See what you qualify for</h2><p>Discover university and college courses, learnerships and skills programmes matching your subjects, marks and APS. Use the simulator to see how a better mark changes your options.</p></div></li>
-          <li><span class="lj-num">04</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="m8 13 3 3 5-6"/></svg><div><h2>Complete the Career Discovery Assessment</h2><p>Answer 30 questions about your interests and strengths. Your answers save automatically, so you can finish later.</p></div></li>
-          <li><span class="lj-num">05</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9M14 3v6h6M14 3l6 6M7 13h6M7 17h3m4 1 2 2 5-5"/></svg><div><h2>Take practice assessments</h2><p>Complete auto-marked subject assessments to see what you understand and where you are struggling.</p></div></li>
-          <li><span class="lj-num">06</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 21V13h4v8M10 21V8h4v13M16 21V3h4v18"/></svg><div><h2>Receive your personalised results</h2><p>View your strengths, learning gaps and subjects or topics requiring additional support.</p></div></li>
-          <li><span class="lj-num">07</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 10 5-10 5L2 8ZM3 12l9 5 9-5M3 17l9 5 9-5"/></svg><div><h2>Get a personalised improvement plan</h2><p>Receive recommended practice questions, video lessons, past papers and AI Tutor help based on your assessment results.</p></div></li>
-          <li><span class="lj-num">08</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M2 12a24 24 0 0 0 20 0M10 13h4"/></svg><div><h2>Discover suitable careers</h2><p>Get recommended careers with match percentages and a personal explanation of why each one suits you. Grade 8–9 learners also get Grade 10 subject recommendations. Try a day in the life with the Career Simulator.</p></div></li>
-          <li class="lj-wide"><span class="lj-num">09</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg><div><h2>Explore each career in detail</h2><p>Learn about:</p><ul class="lj-tags"><li>What the career involves</li><li>Required school subjects</li><li>Minimum APS and admission requirements</li><li>Qualifications and institutions</li><li>Study duration</li><li>Estimated salaries</li><li>Employment prospects</li><li>Related careers</li></ul></div></li>
-          <li><span class="lj-num">10</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v19l-6-4-6 4Z"/></svg><div><h2>Save your favourite careers</h2><p>Build a personalised shortlist of careers, qualifications, institutions and opportunities.</p></div></li>
-          <li><span class="lj-num">11</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><div><h2>Set your academic and career goals</h2><p>Create goals for improving marks, completing assessments, applying to institutions and preparing for your chosen career.</p></div></li>
-          <li><span class="lj-num">12</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 5 6-3 6 3 6-3v17l-6 3-6-3-6 3ZM9 2v17M15 5v17"/></svg><div><h2>Follow your personalised journey</h2><p>Exam Coach turns your target marks into a study plan with a countdown to your exams, and your roadmap tracks your milestones along the way.</p></div></li>
-          <li><span class="lj-num">13</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v18h18M7 15l4-5 4 3 6-8"/></svg><div><h2>Track your progress</h2><p>Use your dashboard to monitor assessments, marks, learning activities, saved careers, goals and applications.</p></div></li>
-          <li class="lj-wide"><span class="lj-num">14</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="6"/><path d="m8 13-2 9 6-3 6 3-2-9"/></svg><div><h2>Earn badges and celebrate achievements</h2><p>Unlock badges for:</p><ul class="lj-tags"><li>Completing your profile</li><li>Calculating your APS</li><li>Finishing assessments</li><li>Improving subject results</li><li>Maintaining learning streaks</li><li>Reaching study goals</li><li>Exploring careers</li><li>Watching video lessons</li></ul></div></li>
-          <li><span class="lj-num">15</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><div><h2>Receive helpful reminders</h2><p>Get reminders for study sessions, unfinished goals, application deadlines and bursary deadlines, in the app, by push notification and by email.</p></div></li>
-          <li><span class="lj-num">16</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11a8 8 0 0 1-8 8H8l-5 3v-7a8 8 0 0 1 8-12h2a8 8 0 0 1 8 8Z"/><path d="M8 10h8M8 14h5"/></svg><div><h2>Get help when you need it</h2><p>Ask the AI Tutor, Voice Tutor or AI Career Coach, join the moderated learner community, and share your progress with a parent through a secure link.</p></div></li>
-          <li><span class="lj-num">17</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H4v18h16V11M13 12l8-9M15 3h6v6"/></svg><div><h2>Find and apply for opportunities</h2><p>Discover universities, colleges, bursaries, learnerships and internships matching your profile, with deadlines and eligibility details. Use Work Readiness to build your CV, practise interviews and write application emails.</p></div></li>
-          <li><span class="lj-num">18</span><svg class="roadmap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 7a9 9 0 0 0-15-2L2 8M2 2v6h6M4 17a9 9 0 0 0 15 2l3-3M22 22v-6h-6"/></svg><div><h2>Update and improve your journey</h2><p>Add new term marks and assessment results so EduRance can update your recommendations, goals and career pathway. You can retake the Career Discovery Assessment after six months.</p></div></li>
-        </ol>
       </div>
     </section>
-
+    <nav class="story-index" aria-label="Learner journey chapters">
+      <div class="shell">
+        <p>The complete 18-step journey</p>
+        <div class="story-chapter-links">
+          <a href="#learner-steps">Your starting point</a>
+          <a href="#your-learning">Your learning</a>
+          <a href="#your-direction">Your direction</a>
+          <a href="#your-next-move">Your next move</a>
+        </div>
+      </div>
+    </nav>
+    <section class="story-chapter story-first" id="learner-steps" aria-labelledby="learner-steps-title">
+      <div class="shell story-spread">
+        <div class="story-chapter-head">
+          <p class="story-chapter-label">The complete EduRance learner journey</p>
+          <h2 id="learner-steps-title">Start with<br> where you are.</h2>
+          <p>Every step a learner takes in EduRance, from creating a profile to finding and applying for opportunities.</p>
+          <p class="story-range">Steps 01–03</p>
+        </div>
+        <div class="story-reading">
+          <ol class="story-steps" start="1">
+            <li class="story-step"><span class="story-number" aria-hidden="true">01</span><div class="story-step-copy"><h3>Create your learner profile</h3><p>Add your grade, subjects, marks, interests and future plans.</p><a class="story-step-link" href="https://eduranceapp.com">Create your learner profile</a></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">02</span><div class="story-step-copy"><h3>Calculate your APS score</h3><p>From Grade 10, enter your subject marks and EduRance calculates your Admission Point Score using the official rules: your best six subjects, excluding Life Orientation. Grade 8–9 learners get subject-choice guidance instead.</p><a class="story-step-link" href="aps-calculator.html">Try the free APS calculator</a></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">03</span><div class="story-step-copy"><h3>See what you qualify for</h3><p>Discover university and college courses, learnerships and skills programmes matching your subjects, marks and APS. Use the simulator to see how a better mark changes your options.</p></div></li>
+          </ol>
+          <a class="story-next-link" href="#your-learning">Next: Your learning</a>
+        </div>
+      </div>
+    </section>
+    <section class="story-chapter story-learning" id="your-learning" aria-labelledby="your-learning-title">
+      <div class="shell story-spread">
+        <div class="story-chapter-head">
+          <p class="story-chapter-label">Your learning</p>
+          <h2 id="your-learning-title">Get to know<br> your strengths.</h2>
+          <p>Discover your interests, check your understanding and focus on the subjects that need your attention.</p>
+          <p class="story-range">Steps 04–07</p>
+        </div>
+        <div class="story-reading">
+          <ol class="story-steps" start="4">
+            <li class="story-step"><span class="story-number" aria-hidden="true">04</span><div class="story-step-copy"><h3>Complete the Career Discovery Assessment</h3><p>Answer 30 questions about your interests and strengths. Your answers save automatically, so you can finish later.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">05</span><div class="story-step-copy"><h3>Take practice assessments</h3><p>Complete auto-marked subject assessments to see what you understand and where you are struggling.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">06</span><div class="story-step-copy"><h3>Receive your personalised results</h3><p>View your strengths, learning gaps and subjects or topics requiring additional support.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">07</span><div class="story-step-copy"><h3>Get a personalised improvement plan</h3><p>Receive recommended practice questions, video lessons, past papers and AI Tutor help based on your assessment results.</p></div></li>
+          </ol>
+          <a class="story-next-link" href="#your-direction">Next: Your direction</a>
+        </div>
+      </div>
+    </section>
+    <section class="story-chapter story-direction" id="your-direction" aria-labelledby="your-direction-title">
+      <div class="shell story-spread">
+        <div class="story-chapter-head">
+          <p class="story-chapter-label">Your direction</p>
+          <h2 id="your-direction-title">Find a direction<br> that fits you.</h2>
+          <p>Explore careers in detail, save the possibilities that interest you and build a plan for your next steps.</p>
+          <p class="story-range">Steps 08–12</p>
+        </div>
+        <div class="story-reading">
+          <ol class="story-steps" start="8">
+            <li class="story-step"><span class="story-number" aria-hidden="true">08</span><div class="story-step-copy"><h3>Discover suitable careers</h3><p>Get recommended careers with match percentages and a personal explanation of why each one suits you. Grade 8–9 learners also get Grade 10 subject recommendations. Try a day in the life with the Career Simulator.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">09</span><div class="story-step-copy"><h3>Explore each career in detail</h3><p>Learn about:</p><ul class="story-details"><li>What the career involves</li><li>Required school subjects</li><li>Minimum APS and admission requirements</li><li>Qualifications and institutions</li><li>Study duration</li><li>Estimated salaries</li><li>Employment prospects</li><li>Related careers</li></ul></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">10</span><div class="story-step-copy"><h3>Save your favourite careers</h3><p>Build a personalised shortlist of careers, qualifications, institutions and opportunities.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">11</span><div class="story-step-copy"><h3>Set your academic and career goals</h3><p>Create goals for improving marks, completing assessments, applying to institutions and preparing for your chosen career.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">12</span><div class="story-step-copy"><h3>Follow your personalised journey</h3><p>Exam Coach turns your target marks into a study plan with a countdown to your exams, and your roadmap tracks your milestones along the way.</p></div></li>
+          </ol>
+          <a class="story-next-link" href="#your-next-move">Next: Your next move</a>
+        </div>
+      </div>
+    </section>
+    <section class="story-chapter story-next" id="your-next-move" aria-labelledby="your-next-move-title">
+      <div class="shell story-spread">
+        <div class="story-chapter-head">
+          <p class="story-chapter-label">Your next move</p>
+          <h2 id="your-next-move-title">Keep building<br> your next move.</h2>
+          <p>Track your progress, get support and reminders, and prepare for the opportunities that match your profile.</p>
+          <p class="story-range">Steps 13–18</p>
+        </div>
+        <div class="story-reading">
+          <ol class="story-steps" start="13">
+            <li class="story-step"><span class="story-number" aria-hidden="true">13</span><div class="story-step-copy"><h3>Track your progress</h3><p>Use your dashboard to monitor assessments, marks, learning activities, saved careers, goals and applications.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">14</span><div class="story-step-copy"><h3>Earn badges and celebrate achievements</h3><p>Unlock badges for:</p><ul class="story-details"><li>Completing your profile</li><li>Calculating your APS</li><li>Finishing assessments</li><li>Improving subject results</li><li>Maintaining learning streaks</li><li>Reaching study goals</li><li>Exploring careers</li><li>Watching video lessons</li></ul></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">15</span><div class="story-step-copy"><h3>Receive helpful reminders</h3><p>Get reminders for study sessions, unfinished goals, application deadlines and bursary deadlines, in the app, by push notification and by email.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">16</span><div class="story-step-copy"><h3>Get help when you need it</h3><p>Ask the AI Tutor, Voice Tutor or AI Career Coach, join the moderated learner community, and share your progress with a parent through a secure link.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">17</span><div class="story-step-copy"><h3>Find and apply for opportunities</h3><p>Discover universities, colleges, bursaries, learnerships and internships matching your profile, with deadlines and eligibility details. Use Work Readiness to build your CV, practise interviews and write application emails.</p></div></li>
+            <li class="story-step"><span class="story-number" aria-hidden="true">18</span><div class="story-step-copy"><h3>Update and improve your journey</h3><p>Add new term marks and assessment results so EduRance can update your recommendations, goals and career pathway. You can retake the Career Discovery Assessment after six months.</p></div></li>
+          </ol>
+          <a class="story-next-link" href="#explore">Open the next chapter</a>
+        </div>
+      </div>
+    </section>
     <section class="cta-wrap" id="explore">
       <div class="shell">
         <div class="cta">
