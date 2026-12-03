@@ -1,50 +1,235 @@
 {
-  "license": "Unsplash License",
-  "license_url": "https://unsplash.com/license",
   "checked_on": "2026-12-03",
-  "note": "Six distinct real photographs. Approximate teenage age range is based on published school/teenage descriptions and visual review; no exact grade or EduRance endorsement is claimed.",
+  "country": "South Africa",
+  "note": "Six distinct real photographs. School settings and locations were checked against original captions and school information. No EduRance membership or endorsement is claimed. Photo rights and attribution are listed per image.",
   "photos": [
     {
-      "name": "secondary-group",
-      "label": "Secondary-school learners on campus",
-      "source": "https://unsplash.com/photos/a-group-of-young-men-standing-next-to-each-other-Z-KCM4gK8C8",
-      "photographer": "Emmanuel Ikwuegbu",
-      "position": "50% 28%"
+      "name": "science-class",
+      "id": "8329322789",
+      "owner": "usaidafrica",
+      "label": "South African learners in a science lesson",
+      "creator": "USAID / R. Zurba",
+      "location": "South Africa",
+      "location_source": "https://commons.wikimedia.org/wiki/File:Education_in_South_Africa_(8329322789).jpg",
+      "position": "60% 36%",
+      "source": "https://www.flickr.com/photos/usaidafrica/8329322789/",
+      "title": "Education in South Africa",
+      "description": "USAID supports the South African Government\u2019s focus on improving the quality of education as outlined in the Department of Basic Education\u2019s Action Plan to 2014: Towards the Realization of Schooling 2025.  Ongoing USAID projects focus on strengthening the effectiveness of teachers and school management.\nPhoto Credit: USAID/R. Zurba\n",
+      "license_url": "https://www.usa.gov/government-copyright",
+      "license_id": 8,
+      "original_url": "https://live.staticflickr.com/8223/8329322789_a847b3cf36_k.jpg",
+      "published_size": [
+        2048,
+        1536
+      ],
+      "original_dimensions": [
+        2048,
+        1536
+      ],
+      "changes": "Resized and converted to WebP. The displayed crop is framed responsively.",
+      "small": {
+        "path": "assets/story-sa-science-class-small.webp",
+        "width": 900,
+        "height": 675
+      },
+      "large": {
+        "path": "assets/story-sa-science-class-large.webp",
+        "width": 1800,
+        "height": 1350
+      },
+      "license": "Public domain (U.S. Government work)",
+      "country": "South Africa",
+      "sha256": "4125987bd937e46345ba127262756c9f44af078d0a40a7d54d7daa32614b753b"
     },
     {
-      "name": "home-revision",
-      "label": "A teenage learner revising at home",
-      "source": "https://unsplash.com/photos/two-women-smiling-while-studying-at-a-table-90ctJcyrRLs",
-      "photographer": "Vitaly Gariev",
-      "position": "58% 35%"
+      "name": "grade-eight",
+      "id": "52500807757",
+      "owner": "wynbergman",
+      "label": "Grade 8 learners at Wynberg Boys High School",
+      "creator": "Wynberg Media",
+      "location": "Cape Town, South Africa",
+      "location_source": "https://wbhs.org.za/contact-us/",
+      "position": "60% 30%",
+      "source": "https://www.flickr.com/photos/wynbergman/52500807757/",
+      "title": "WBHS-Grade8-PET (23)",
+      "description": "Tuesday 15 November 22: Grade 8 Physical Education and Training (PET) on the Silverhurst Fields #SuperaMoras",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_id": 10,
+      "original_url": "https://live.staticflickr.com/65535/52500807757_9ef341b232_h.jpg",
+      "published_size": [
+        1440,
+        960
+      ],
+      "original_dimensions": [
+        1440,
+        960
+      ],
+      "changes": "Cropped, resized and converted to WebP. The displayed crop is framed responsively.",
+      "small": {
+        "path": "assets/story-sa-grade-eight-small.webp",
+        "width": 900,
+        "height": 510
+      },
+      "large": {
+        "path": "assets/story-sa-grade-eight-large.webp",
+        "width": 1440,
+        "height": 816
+      },
+      "license": "Public Domain Mark 1.0",
+      "country": "South Africa",
+      "sha256": "51df400340a1ad069838bad785cb808b3d3c49822322d54de89daddebd1d32e2"
     },
     {
-      "name": "phone-study",
-      "label": "A teenage learner using a phone and book",
-      "source": "https://unsplash.com/photos/teenager-in-school-uniform-using-phone-and-book-wdkzo8a6MFM",
-      "photographer": "Nhel ian Jayme",
-      "position": "50% 30%"
+      "name": "science-expo",
+      "id": "52327096890",
+      "owner": "wynbergman",
+      "label": "Wynberg learners presenting a science project",
+      "creator": "Wynberg Media",
+      "location": "Cape Town, South Africa",
+      "location_source": "https://wbhs.org.za/contact-us/",
+      "position": "50% 32%",
+      "source": "https://www.flickr.com/photos/wynbergman/52327096890/",
+      "title": "WBHS-Academics-ScienceExpo (42)",
+      "description": "Wednesday 31 August 22: #WynbergAcademics held its Science Expo in the Clegg Hall, part of the national Eskom-sponsored Expo for Young Scientists competition. Find out more about  the competition online <a href=\"https://bit.ly/3ed8K5E\" rel=\"noreferrer nofollow\">bit.ly/3ed8K5E</a> #SuperaMoras",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_id": 10,
+      "original_url": "https://live.staticflickr.com/65535/52327096890_a37f4e7afe_h.jpg",
+      "published_size": [
+        1440,
+        960
+      ],
+      "original_dimensions": [
+        1024,
+        683
+      ],
+      "changes": "Cropped, resized and converted to WebP. The displayed crop is framed responsively.",
+      "small": {
+        "path": "assets/story-sa-science-expo-small.webp",
+        "width": 900,
+        "height": 511
+      },
+      "large": {
+        "path": "assets/story-sa-science-expo-large.webp",
+        "width": 1024,
+        "height": 581
+      },
+      "license": "Public Domain Mark 1.0",
+      "country": "South Africa",
+      "sha256": "a708cf3a5d74833230eacf4f16270006cd678a903410d4d91ea51bd524bca159"
     },
     {
-      "name": "classroom-teens",
-      "label": "Teenagers studying in the classroom",
-      "source": "https://unsplash.com/photos/students-in-white-uniforms-sitting-at-desks-in-classroom-SZW4OQA_lME",
-      "photographer": "Fajar Herlambang STUDIO",
-      "position": "48% 33%"
+      "name": "matric-art",
+      "id": "52427672245",
+      "owner": "wynbergman",
+      "label": "A matric learner at the Wynberg art exhibition",
+      "creator": "Wynberg Media",
+      "location": "Cape Town, South Africa",
+      "location_source": "https://wbhs.org.za/contact-us/",
+      "position": "50% 25%",
+      "source": "https://www.flickr.com/photos/wynbergman/52427672245/",
+      "title": "WBHS-Academics-MatricArtExhibition (25)",
+      "description": "Wednesday 12 October 22: A wonderful evening in the Art block of the Engineering &amp; Design Faculty - the official (and stunning) Matric Art Exhibition for 2022 afforded a look into the creative work across all grades displayed in the various classrooms. Well done Matrics and teachers! #SuperaMoras",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_id": 10,
+      "original_url": "https://live.staticflickr.com/65535/52427672245_45a0a4adce_h.jpg",
+      "published_size": [
+        1440,
+        960
+      ],
+      "original_dimensions": [
+        1440,
+        960
+      ],
+      "changes": "Cropped, resized and converted to WebP. The displayed crop is framed responsively.",
+      "small": {
+        "path": "assets/story-sa-matric-art-small.webp",
+        "width": 900,
+        "height": 510
+      },
+      "large": {
+        "path": "assets/story-sa-matric-art-large.webp",
+        "width": 1440,
+        "height": 816
+      },
+      "license": "Public Domain Mark 1.0",
+      "country": "South Africa",
+      "sha256": "e3f6abc3a29bafb2fb00cc3445dd644d6a3a4fc2d39595d9613dc5b751c149d2"
     },
     {
-      "name": "library-teens",
-      "label": "Teenage learners revising in the library",
-      "source": "https://unsplash.com/photos/students-studying-at-tables-in-a-library-EP8lBWLFLkg",
-      "photographer": "jason hu",
-      "position": "50% 40%"
+      "name": "matric-friends",
+      "id": "54061831146",
+      "owner": "21162417@N07",
+      "label": "Matric friends at St Marys School in Johannesburg",
+      "creator": "flowcomm",
+      "location": "Waverley, Johannesburg, South Africa",
+      "location_source": "https://commons.wikimedia.org/wiki/File:Last_week_of_Matric_2024_-_54061831146.jpg",
+      "position": "50% 38%",
+      "source": "https://www.flickr.com/photos/21162417@N07/54061831146/",
+      "title": "Last week of Matric 2024",
+      "description": "",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "license_id": 4,
+      "original_url": "https://live.staticflickr.com/65535/54061831146_e8c893ed8a_6k.jpg",
+      "published_size": [
+        6000,
+        4000
+      ],
+      "original_dimensions": [
+        6000,
+        4000
+      ],
+      "changes": "Resized and converted to WebP. The displayed crop is framed responsively.",
+      "small": {
+        "path": "assets/story-sa-matric-friends-small.webp",
+        "width": 900,
+        "height": 600
+      },
+      "large": {
+        "path": "assets/story-sa-matric-friends-large.webp",
+        "width": 1800,
+        "height": 1200
+      },
+      "license": "CC BY 2.0",
+      "country": "South Africa",
+      "sha256": "4b415ad49b46544186a81eeac81b02575d6fe9e364bd3e96bbd8b55c8b8f70d1"
     },
     {
-      "name": "classroom-session",
-      "label": "Secondary-school classroom participation",
-      "source": "https://unsplash.com/photos/a-woman-standing-in-front-of-a-group-of-children-VC6MGt9ZoBA",
-      "photographer": "Emmanuel Ikwuegbu",
-      "position": "32% 30%"
+      "name": "school-team",
+      "id": "52751044727",
+      "owner": "wynbergman",
+      "label": "Under-14 school teammates in Cape Town",
+      "creator": "Wynberg Media",
+      "location": "Cape Town, South Africa",
+      "location_source": "https://wbhs.org.za/contact-us/",
+      "position": "50% 38%",
+      "source": "https://www.flickr.com/photos/wynbergman/52751044727/",
+      "title": "WBHS basketball vs. Groote Schuur, Wednesday 15 2023. (photo: Da",
+      "description": "Wednesday 15 March 23: #WynbergBasketball U14A vs Groote Schuur. Follow Wynberg Basketball on our website <a href=\"http://bit.ly/WBHS-Basketball\" rel=\"noreferrer nofollow\">bit.ly/WBHS-Basketball</a> and on Facebook <a href=\"http://on.fb.me/1ECs8OC\" rel=\"noreferrer nofollow\">on.fb.me/1ECs8OC</a> #SuperaMoras",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "license_id": 10,
+      "original_url": "https://live.staticflickr.com/65535/52751044727_9fc44660ef_b.jpg",
+      "published_size": [
+        960,
+        640
+      ],
+      "original_dimensions": [
+        960,
+        640
+      ],
+      "changes": "Resized and converted to WebP. The displayed crop is framed responsively.",
+      "small": {
+        "path": "assets/story-sa-school-team-small.webp",
+        "width": 900,
+        "height": 600
+      },
+      "large": {
+        "path": "assets/story-sa-school-team-large.webp",
+        "width": 960,
+        "height": 640
+      },
+      "license": "Public Domain Mark 1.0",
+      "country": "South Africa",
+      "sha256": "f7be63b4230cb65b772bca01e6ad7d00038ca58452b7b26040283728e94c729a"
     }
   ]
 }

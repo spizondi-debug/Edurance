@@ -134,9 +134,9 @@
 }
 @media (prefers-reduced-motion: reduce) { .story-media .story-slide { transition: none; } }
 
-/* Portrait subjects stay clear of the headline on larger screens. */
+/* Foreground subjects stay clear of the headline on larger screens. */
 @media (min-width: 941px) {
-  .story-media .story-slide:nth-child(3), .story-media .story-slide:nth-child(4), .story-media .story-slide:nth-child(6) { left: 38%; width: 62%; }
+  .story-media .story-slide:nth-child(3), .story-media .story-slide:nth-child(4), .story-media .story-slide:nth-child(5) { left: 38%; width: 62%; }
 }
 
 /* Six distinct slides remain easy to select on small screens. */
