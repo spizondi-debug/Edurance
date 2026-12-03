@@ -2,22 +2,49 @@
   "license": "Unsplash License",
   "license_url": "https://unsplash.com/license",
   "checked_on": "2026-12-03",
-  "usage": "Decorative stock photography for the learner journey; the people shown are not presented as EduRance users or endorsers.",
+  "note": "Six distinct real photographs. Approximate teenage age range is based on published school/teenage descriptions and visual review; no exact grade or EduRance endorsement is claimed.",
   "photos": [
     {
-      "asset": "story-stock-classroom",
-      "photographer": "Ben White",
-      "source": "https://unsplash.com/photos/boy-holding-white-paper-83tkHLPgg2Q"
+      "name": "secondary-group",
+      "label": "Secondary-school learners on campus",
+      "source": "https://unsplash.com/photos/a-group-of-young-men-standing-next-to-each-other-Z-KCM4gK8C8",
+      "photographer": "Emmanuel Ikwuegbu",
+      "position": "50% 28%"
     },
     {
-      "asset": "story-stock-school",
-      "photographer": "Annie Spratt",
-      "source": "https://unsplash.com/photos/group-of-children-inside-room-OIuCXxx08yg"
+      "name": "home-revision",
+      "label": "A teenage learner revising at home",
+      "source": "https://unsplash.com/photos/two-women-smiling-while-studying-at-a-table-90ctJcyrRLs",
+      "photographer": "Vitaly Gariev",
+      "position": "58% 35%"
     },
     {
-      "asset": "story-stock-digital-learning",
-      "photographer": "Desola Lanre-Ologun",
-      "source": "https://unsplash.com/photos/woman-and-man-sitting-in-front-of-monitor-IgUR1iX0mqM"
+      "name": "phone-study",
+      "label": "A teenage learner using a phone and book",
+      "source": "https://unsplash.com/photos/teenager-in-school-uniform-using-phone-and-book-wdkzo8a6MFM",
+      "photographer": "Nhel ian Jayme",
+      "position": "50% 30%"
+    },
+    {
+      "name": "classroom-teens",
+      "label": "Teenagers studying in the classroom",
+      "source": "https://unsplash.com/photos/students-in-white-uniforms-sitting-at-desks-in-classroom-SZW4OQA_lME",
+      "photographer": "Fajar Herlambang STUDIO",
+      "position": "48% 33%"
+    },
+    {
+      "name": "library-teens",
+      "label": "Teenage learners revising in the library",
+      "source": "https://unsplash.com/photos/students-studying-at-tables-in-a-library-EP8lBWLFLkg",
+      "photographer": "jason hu",
+      "position": "50% 40%"
+    },
+    {
+      "name": "classroom-session",
+      "label": "Secondary-school classroom participation",
+      "source": "https://unsplash.com/photos/a-woman-standing-in-front-of-a-group-of-children-VC6MGt9ZoBA",
+      "photographer": "Emmanuel Ikwuegbu",
+      "position": "32% 30%"
     }
   ]
 }
