@@ -1,0 +1,23 @@
+{
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "checked_on": "2026-12-03",
+  "usage": "Decorative stock photography for the learner journey; the people shown are not presented as EduRance users or endorsers.",
+  "photos": [
+    {
+      "asset": "story-stock-classroom",
+      "photographer": "Ben White",
+      "source": "https://unsplash.com/photos/boy-holding-white-paper-83tkHLPgg2Q"
+    },
+    {
+      "asset": "story-stock-school",
+      "photographer": "Annie Spratt",
+      "source": "https://unsplash.com/photos/group-of-children-inside-room-OIuCXxx08yg"
+    },
+    {
+      "asset": "story-stock-digital-learning",
+      "photographer": "Desola Lanre-Ologun",
+      "source": "https://unsplash.com/photos/woman-and-man-sitting-in-front-of-monitor-IgUR1iX0mqM"
+    }
+  ]
+}

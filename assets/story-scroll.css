@@ -108,3 +108,28 @@
   .page-story .btn { transition: none; }
   .page-story .btn:hover { transform: none; }
 }
+
+/* The headline stays fixed while the licensed stock photographs crossfade. */
+.story-media .story-slide { position: absolute; inset: 0 0 0 28%; width: 72%; height: 100%; object-position: center 35%; opacity: 0; transition: opacity .6s ease; mask-image: linear-gradient(90deg, transparent, #000 14%); }
+.story-media .story-slide.is-current { opacity: 1; }
+.story-slider-bar { position: absolute; left: 50%; bottom: 22px; z-index: 2; transform: translateX(-50%); display: flex; justify-content: flex-end; pointer-events: none; }
+.story-slider-controls { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid rgba(255,255,255,.35); border-radius: 12px; color: #fff; background: rgba(7,27,63,.88); pointer-events: auto; }
+.story-slider-controls[hidden] { display: none; }
+.story-slider-controls button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 7px 12px; border: 1px solid rgba(255,255,255,.35); border-radius: 7px; background: transparent; color: #fff; font: 700 .875rem Manrope, system-ui, sans-serif; cursor: pointer; }
+.story-slider-controls button:hover { background: rgba(255,255,255,.15); }
+.story-slider-controls button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.story-slide-dots { display: flex; }
+.story-slider-controls .story-slide-dot { width: 44px; padding: 0; border: 0; }
+.story-slide-dot span { width: 10px; height: 10px; border: 1.5px solid #fff; border-radius: 50%; }
+.story-slide-dot[aria-current="true"] span { background: #fff; }
+.story-slide-counter { min-width: 34px; text-align: center; font-size: .875rem; font-weight: 700; }
+.story-slide-toggle { min-width: 62px; }
+.story-slider-status { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 940px) {
+  .story-media .story-slide { left: 0; width: 100%; mask-image: none; object-position: center 35%; }
+  .story-slider-bar { top: calc(clamp(205px, 45vw, 300px) - 64px); bottom: auto; justify-content: center; }
+  .story-slider-controls { padding: 5px 8px; gap: 5px; }
+  .story-slider-controls .story-slide-direction { display: none; }
+  .story-slide-counter { margin-inline: 3px; }
+}
+@media (prefers-reduced-motion: reduce) { .story-media .story-slide { transition: none; } }
