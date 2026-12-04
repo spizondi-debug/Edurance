@@ -19,9 +19,16 @@
     const kind = article.dataset.videoKind === 'overview' ? 'overview' : 'story';
     play.hidden = false;
     play.addEventListener('click', () => {
-      player.play().catch(() => { fallback.hidden = false; });
+      if (player.paused) {
+        player.play().catch(() => { fallback.hidden = false; });
+      } else {
+        player.pause();
+      }
     });
-    player.addEventListener('play', () => { play.hidden = true; });
+    player.addEventListener('play', () => {
+      play.textContent = 'Pause video';
+      play.setAttribute('aria-label', `Pause video: ${label}`);
+    });
     player.addEventListener('pause', () => {
       play.hidden = false;
       play.textContent = player.ended ? 'Watch again' : `Continue ${kind}`;
