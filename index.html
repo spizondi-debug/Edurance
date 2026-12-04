@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="styles.css?v=20261201learn-grow-go">
-  <link rel="stylesheet" href="assets/learner-stories.css?v=20261204">
+  <link rel="stylesheet" href="assets/learner-stories.css?v=20261204-overview">
 </head>
 <body>
   <header>
@@ -236,10 +236,26 @@
       <div class="shell">
         <div class="learner-stories__heading">
           <span class="eyebrow">Learner stories</span>
-          <h2 id="learner-stories-title">Three learners. Their own words.</h2>
-          <p>Hear how they use EduRance for schoolwork, APS, study funding and their next steps. Watch their complete stories or read the transcripts.</p>
+          <h2 id="learner-stories-title">Meet EduRance. Hear their stories.</h2>
+          <p>Start with a full introduction to EduRance, then hear how three learners use it for schoolwork, APS, study funding and their next steps. Watch the complete videos or read the transcripts.</p>
         </div>
         <div class="learner-stories__grid">
+          <article class="learner-story" data-video-kind="overview">
+            <div class="learner-story__meta"><span>EduRance overview</span><span class="learner-story__duration">Full video · 1:25</span></div>
+            <div class="learner-story__media">
+              <video id="edurance-overview-video" class="learner-story__video" controls playsinline preload="none" width="720" height="1280" poster="assets/testimonials/edurance-overview-poster.jpg" aria-labelledby="edurance-overview-title" aria-describedby="edurance-overview-description">
+                <source src="assets/testimonials/edurance-overview-full.mp4" type="video/mp4">
+                <a href="assets/testimonials/edurance-overview-full.mp4">Watch the full EduRance overview</a>.
+              </video>
+              <button class="learner-story__play" type="button" data-story-play hidden aria-controls="edurance-overview-video" aria-label="Watch overview: An introduction to EduRance">Watch overview</button>
+            </div>
+            <p class="learner-story__fallback" data-video-fallback hidden>The video could not load. <a href="assets/testimonials/edurance-overview-full.mp4">Open the full overview</a>.</p>
+            <div class="learner-story__body">
+              <h3 id="edurance-overview-title">An introduction to EduRance</h3>
+              <p id="edurance-overview-description">A complete introduction to APS, AI study help, exam practice, careers, funding and keeping track of your goals.</p>
+              <details class="learner-story__transcript"><summary>Read the transcript</summary><div><p>Did you know that there&#x27;s an educational programme designed for South African learners, not only to improve their marks, but to plan on their future? Well, let me introduce you to EduRance. EduRance is a free learning platform for grade 8 to grade 12 learners, and it brings so many academic, useful resources together in one place.</p><p>Firstly, it has an APS calculator which helps learners understand their admission points and explore university courses they could qualify for. Secondly, it offers AI-powered learning assistance, including AI tutors which could help explain difficult school topics.</p><p>You can also access past examination papers, memos, practice questions, and mock exams to help prepare yourself for upcoming tests. But that&#x27;s not all. EduRance also helps learners discover different careers, find bursary opportunities, discover learnerships and internships, and keep track of important application deadlines.</p><p>Another great feature is that you can monitor your academic progress, set study goals, and celebrate your achievements. And the best part? It&#x27;s free for all South African learners from grade 8 to grade 12. EduRance isn&#x27;t just about passing your next examination.</p><p>It&#x27;s about understanding your potential and preparing for the opportunities waiting for you. So, if you&#x27;re a learner looking for a better way to organise your academic journey, make sure you check out EduRance.</p></div></details>
+            </div>
+          </article>
           <article class="learner-story">
             <div class="learner-story__meta"><span>Learner story</span><span class="learner-story__duration">Full story · 1:03</span></div>
             <div class="learner-story__media">
@@ -412,5 +428,5 @@
 })();
 </script>
 <script src="assets/mobile-menu.js" defer></script>
-<script src="assets/learner-stories.js?v=20261204" defer></script>
+<script src="assets/learner-stories.js?v=20261204-overview" defer></script>
 </body></html>

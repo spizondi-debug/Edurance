@@ -16,6 +16,7 @@
     const fallback = article.querySelector('[data-video-fallback]');
     const play = article.querySelector('[data-story-play]');
     const label = article.querySelector('h3').textContent;
+    const kind = article.dataset.videoKind === 'overview' ? 'overview' : 'story';
     play.hidden = false;
     play.addEventListener('click', () => {
       player.play().catch(() => { fallback.hidden = false; });
@@ -23,7 +24,7 @@
     player.addEventListener('play', () => { play.hidden = true; });
     player.addEventListener('pause', () => {
       play.hidden = false;
-      play.textContent = player.ended ? 'Watch again' : 'Continue story';
+      play.textContent = player.ended ? 'Watch again' : `Continue ${kind}`;
       play.setAttribute('aria-label', `${play.textContent}: ${label}`);
     });
     player.addEventListener('ended', () => {
