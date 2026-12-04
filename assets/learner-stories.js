@@ -20,7 +20,9 @@
     play.hidden = false;
     play.addEventListener('click', () => {
       if (player.paused) {
-        player.play().catch(() => { fallback.hidden = false; });
+        player.play().catch((error) => {
+          if (error.name !== 'AbortError') showFallback();
+        });
       } else {
         player.pause();
       }
@@ -28,6 +30,10 @@
     player.addEventListener('play', () => {
       play.textContent = 'Pause video';
       play.setAttribute('aria-label', `Pause video: ${label}`);
+    });
+    player.addEventListener('playing', () => {
+      fallback.hidden = true;
+      play.hidden = false;
     });
     player.addEventListener('pause', () => {
       play.hidden = false;
