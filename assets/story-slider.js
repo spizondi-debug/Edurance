@@ -8,16 +8,19 @@
   const toggle = root.querySelector('[data-slide-toggle]');
   const counter = root.querySelector('[data-slide-counter]');
   const status = root.querySelector('[data-slide-status]');
+  const heading = root.querySelector('[data-slide-heading]');
+  const description = root.querySelector('[data-slide-description]');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (slides.length < 2 || !controls || !toggle) return;
+  if (slides.length < 2 || !controls || !toggle || !heading || !description) return;
+  const messages = slides.map(slide => ({
+    headline: JSON.parse(slide.dataset.headline),
+    description: slide.dataset.description
+  }));
   let current = 0;
   let timer;
   let request = 0;
   let paused = reduced.matches || Boolean(navigator.connection?.saveData);
-  let focused = false;
-  let hovered = false;
   let visible = true;
-  let focusedPlay = false;
   const delay = 8000;
 
   function load(slide) {
@@ -37,7 +40,7 @@
   }
   function schedule() {
     clearTimeout(timer);
-    if (paused || hovered || (focused && !focusedPlay) || !visible || document.hidden) return;
+    if (paused || !visible || document.hidden) return;
     timer = setTimeout(() => show(current + 1, false), delay);
   }
   function update() {
@@ -47,26 +50,39 @@
     });
     counter.textContent = `${current + 1} / ${slides.length}`;
     toggle.textContent = paused ? 'Play' : 'Pause';
-    toggle.setAttribute('aria-label', paused ? 'Play image slideshow' : 'Pause image slideshow');
+    toggle.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+  }
+  function updateMessage() {
+    const message = messages[current];
+    heading.replaceChildren(...message.headline.map(line => {
+      const span = document.createElement('span');
+      span.textContent = line;
+      return span;
+    }));
+    description.textContent = message.description;
+  }
+  function prepareNext() {
+    if (!navigator.connection?.saveData) load(slides[(current + 1) % slides.length]).catch(() => {});
   }
   async function show(index, manual = true) {
     clearTimeout(timer);
-    if (manual) { paused = true; focusedPlay = false; }
     update();
     const ticket = ++request;
     const next = (index + slides.length) % slides.length;
     try {
       await load(slides[next]);
       if (ticket !== request) return;
-      if (!manual && (paused || hovered || (focused && !focusedPlay) || !visible || document.hidden)) {
+      if (!manual && (paused || !visible || document.hidden)) {
         schedule();
         return;
       }
       slides[current].classList.remove('is-current');
       slides[next].classList.add('is-current');
       current = next;
+      updateMessage();
       update();
-      if (manual) status.textContent = `Image ${current + 1} of ${slides.length}: ${slides[current].dataset.label}`;
+      if (manual) status.textContent = `Slide ${current + 1} of ${slides.length}: ${messages[current].headline.join(' ')} ${messages[current].description}`;
+      prepareNext();
     } catch {
       if (ticket !== request) return;
       paused = true;
@@ -80,30 +96,21 @@
   dots.forEach((dot, i) => dot.addEventListener('click', () => show(i)));
   toggle.addEventListener('click', () => {
     paused = !paused;
-    focusedPlay = !paused;
     update();
     schedule();
   });
   controls.addEventListener('keydown', event => {
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     event.preventDefault();
+    paused = true;
     show(current + (event.key === 'ArrowRight' ? 1 : -1));
   });
-  root.addEventListener('pointerenter', event => {
-    if (event.pointerType !== 'mouse') return;
-    hovered = true;
-    schedule();
-  });
-  root.addEventListener('pointerleave', () => { hovered = false; schedule(); });
   root.addEventListener('focusin', event => {
-    focused = true;
-    if (event.target !== toggle) { paused = true; focusedPlay = false; update(); }
-    schedule();
-  });
-  root.addEventListener('focusout', event => {
-    if (root.contains(event.relatedTarget)) return;
-    focused = false;
-    focusedPlay = false;
+    // Keyboard users can read and navigate without automatic changes.
+    // A pointer resting over the hero does not interrupt rotation.
+    if (!event.target.matches(':focus-visible')) return;
+    paused = true;
+    update();
     schedule();
   });
   document.addEventListener('visibilitychange', schedule);
@@ -132,5 +139,6 @@
   root.addEventListener('pointercancel', () => { touch = null; }, { passive: true });
   controls.hidden = false;
   update();
+  prepareNext();
   schedule();
 })();

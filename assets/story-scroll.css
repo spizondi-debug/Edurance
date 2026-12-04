@@ -109,7 +109,9 @@
   .page-story .btn:hover { transform: none; }
 }
 
-/* The headline stays fixed while the licensed stock photographs crossfade. */
+/* Each photograph advances with its headline and description. */
+.story-hero h1 { min-height: 3.21em; }
+.story-hero-summary { min-height: 4.8em; }
 .story-media .story-slide { position: absolute; inset: 0 0 0 28%; width: 72%; height: 100%; object-position: center 35%; opacity: 0; transition: opacity .6s ease; mask-image: linear-gradient(90deg, transparent, #000 14%); }
 .story-media .story-slide.is-current { opacity: 1; }
 .story-slider-bar { position: absolute; left: 50%; bottom: 22px; z-index: 2; transform: translateX(-50%); display: flex; justify-content: flex-end; pointer-events: none; }
