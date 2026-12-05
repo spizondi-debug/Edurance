@@ -6,8 +6,7 @@
   const descriptions = Array.from(hero.querySelectorAll('.hero-description'));
   const controls = hero.querySelector('.hero-slideshow-controls');
   const dots = Array.from(hero.querySelectorAll('[data-hero-slide]'));
-  const toggle = hero.querySelector('#headline-pause');
-  if (!heading || !controls || !toggle || headlines.length < 2 ||
+  if (!heading || !controls || headlines.length < 2 ||
       headlines.length !== descriptions.length || headlines.length !== dots.length) return;
 
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -48,11 +47,6 @@
     heading.setAttribute('aria-label', headlines[index].textContent.trim());
   }
 
-  function updateToggle() {
-    toggle.setAttribute('aria-pressed', String(paused));
-    toggle.textContent = paused ? 'Resume slides' : 'Pause slides';
-  }
-
   dots.forEach((dot, position) => {
     dot.addEventListener('click', () => {
       show(position);
@@ -72,11 +66,6 @@
     });
   });
 
-  toggle.addEventListener('click', () => {
-    paused = !paused;
-    updateToggle();
-    schedule();
-  });
   hero.addEventListener('mouseenter', () => { hovered = true; stop(); });
   hero.addEventListener('mouseleave', () => { hovered = false; schedule(); });
   hero.addEventListener('focusin', () => { focused = true; stop(); });
@@ -87,12 +76,10 @@
   document.addEventListener('visibilitychange', schedule);
   motion.addEventListener('change', event => {
     paused = event.matches;
-    updateToggle();
     schedule();
   });
 
   controls.hidden = false;
   show(0);
-  updateToggle();
   schedule();
 })();
