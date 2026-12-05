@@ -4,10 +4,7 @@
   const heading = hero.querySelector('.hero-rotator');
   const headlines = Array.from(hero.querySelectorAll('.hero-rotator .hl'));
   const descriptions = Array.from(hero.querySelectorAll('.hero-description'));
-  const controls = hero.querySelector('.hero-slideshow-controls');
-  const dots = Array.from(hero.querySelectorAll('[data-hero-slide]'));
-  if (!heading || !controls || headlines.length < 2 ||
-      headlines.length !== descriptions.length || headlines.length !== dots.length) return;
+  if (!heading || headlines.length < 2 || headlines.length !== descriptions.length) return;
 
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0;
@@ -39,32 +36,8 @@
         item.setAttribute('aria-hidden', String(!active));
       });
     });
-    dots.forEach((dot, position) => {
-      dot.classList.toggle('is-active', position === index);
-      if (position === index) dot.setAttribute('aria-current', 'true');
-      else dot.removeAttribute('aria-current');
-    });
     heading.setAttribute('aria-label', headlines[index].textContent.trim());
   }
-
-  dots.forEach((dot, position) => {
-    dot.addEventListener('click', () => {
-      show(position);
-      schedule();
-    });
-    dot.addEventListener('keydown', event => {
-      let target = position;
-      if (event.key === 'ArrowRight') target = (position + 1) % dots.length;
-      else if (event.key === 'ArrowLeft') target = (position - 1 + dots.length) % dots.length;
-      else if (event.key === 'Home') target = 0;
-      else if (event.key === 'End') target = dots.length - 1;
-      else return;
-      event.preventDefault();
-      show(target);
-      dots[target].focus();
-      schedule();
-    });
-  });
 
   hero.addEventListener('mouseenter', () => { hovered = true; stop(); });
   hero.addEventListener('mouseleave', () => { hovered = false; schedule(); });
@@ -79,7 +52,6 @@
     schedule();
   });
 
-  controls.hidden = false;
   show(0);
   schedule();
 })();
