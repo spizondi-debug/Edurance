@@ -58,3 +58,8 @@
   .learner-story__body { padding: 24px; }
   .learner-story__body h3 { min-height: 0; }
 }
+
+.learner-stories__more { display: flex; justify-content: center; margin-top: 36px; }
+.learner-stories__more .btn { min-height: 48px; padding-inline: 30px; font-size: 1rem; }
+.learner-stories__continuation { margin-top: 64px; scroll-margin-top: 110px; }
+#platform-explainer { scroll-margin-top: 100px; }
