@@ -1,0 +1,102 @@
+{
+  "updated": "2026-12-05",
+  "scope": "Public website only. A source check applies to the named claims, not every claim on the site.",
+  "sources": [
+    {
+      "page": "nsfas-2027.html",
+      "url": "https://nsfas.org.za/content/index.html",
+      "checked": "2026-12-05",
+      "claims": [
+        "General 2027 application window closed on 31 October 2026",
+        "Existing applicants should track on myNSFAS"
+      ]
+    },
+    {
+      "page": "nsfas-2027.html",
+      "url": "https://www.nsfas.org.za/content/faqs.html",
+      "checked": "2026-12-05",
+      "claims": [
+        "Bursary income thresholds and applicant categories; distinguish loan rules"
+      ]
+    },
+    {
+      "page": "uj-2027.html",
+      "url": "https://www.uj.ac.za/admission-aid/new/",
+      "checked": "2026-12-05",
+      "claims": [
+        "General undergraduate deadline: 31 October 2026 at 12:00",
+        "General notice says no late applications"
+      ]
+    },
+    {
+      "page": "unisa-2027.html",
+      "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/FAQs",
+      "checked": "2026-12-05",
+      "claims": [
+        "Undergraduate applications are closed; application and offer rules"
+      ]
+    },
+    {
+      "page": "subjects-needed-for-psychology.html",
+      "url": "https://www.wits.ac.za/shcd/psychology/academic-programmes/masters/master-of-arts-in-clinical-psychology/",
+      "checked": "2026-12-05",
+      "claims": [
+        "Clinical professional training and internship, board examination and clinical community service; not universal to other categories"
+      ]
+    },
+    {
+      "page": "subjects-needed-for-psychology.html",
+      "url": "https://www.wits.ac.za/course-finder/undergraduate/humanities/ba/",
+      "checked": "2026-12-05",
+      "claims": [
+        "Psychology among BA fields; exact programme requirements and selection apply"
+      ]
+    },
+    {
+      "page": "subjects-needed-for-psychology.html",
+      "url": "https://www.wits.ac.za/shcd/psychology/academic-programmes/undergraduate/",
+      "checked": "2026-12-05",
+      "claims": [
+        "Psychology major includes specific research methods requirements"
+      ]
+    },
+    {
+      "page": "teaching-bursaries-2027.html",
+      "url": "https://www.funzalushaka.doe.gov.za/",
+      "checked": "2026-12-05",
+      "claims": [
+        "Opened 1 October 2026; new applications close 31 January 2027; returning bursars deadline 30 November 2026"
+      ]
+    },
+    {
+      "page": "teaching-bursaries-2027.html",
+      "url": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/2027FunzaLushakaBursaryProgramme.aspx",
+      "checked": "2026-12-05",
+      "claims": [
+        "2027 intake opening and separate new/returning applicant closing dates"
+      ]
+    }
+  ],
+  "historical_schedules": [
+    {
+      "page": "universities-2027.html",
+      "recorded": "2026-09-26",
+      "status": "Historical schedule only; not a current availability assertion"
+    },
+    {
+      "page": "engineering-bursaries-2027.html",
+      "recorded": "2026-09-26",
+      "status": "Historical schedule only; not a current availability assertion"
+    },
+    {
+      "page": "it-bursaries-2027.html",
+      "recorded": "2026-09-26",
+      "status": "Historical schedule only; not a current availability assertion"
+    },
+    {
+      "page": "nursing-bursaries-2027.html",
+      "recorded": "2026-09-26",
+      "status": "Historical schedule only; not a current availability assertion"
+    }
+  ]
+}
