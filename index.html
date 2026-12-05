@@ -25,6 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css?v=20261205-seo">
+  <link rel="stylesheet" href="assets/hero-slideshow.css?v=20261205-1">
   <link rel="stylesheet" href="assets/learner-stories.css?v=20261205-collection">
 </head>
 <body>
@@ -55,8 +56,31 @@
             <span class="hl" aria-hidden="true">Choose Grade 10 subjects <span>that open doors.</span></span>
             <span class="hl" aria-hidden="true">Free for every learner, <span>on any phone.</span></span>
           </div>
-          <button class="rotation-toggle" id="headline-pause" type="button" aria-pressed="false">Pause headlines</button>
-          <p>EduRance helps learners calculate their APS, explore courses that may match their marks, discover careers that suit them and study smarter with AI tutors, past papers and mock exams, with goals, badges and deadline reminders to keep them on track.</p>
+          <div class="hero-description-slider" id="hero-descriptions" role="group" aria-label="About EduRance" aria-live="off">
+            <p class="hero-description is-active" id="hero-description-1">Your next chapter starts with a clearer plan. Check your APS, explore courses that could match your marks and discover funding opportunities, all in one free place built for South African learners.</p>
+            <p class="hero-description" id="hero-description-2" aria-hidden="true">Big goals start with knowing where you are. Track your marks and APS, spot subjects that need attention and turn your next steps into goals you can work towards.</p>
+            <p class="hero-description" id="hero-description-3" aria-hidden="true">Your dream course deserves a funding plan. Explore bursaries and application deadlines, then keep track of opportunities worth preparing for while there is still time to act.</p>
+            <p class="hero-description" id="hero-description-4" aria-hidden="true">Stuck on a topic? Get step-by-step explanations from AI tutors, practise with past papers and test yourself with mock exams. Build understanding and confidence, one study session at a time.</p>
+            <p class="hero-description" id="hero-description-5" aria-hidden="true">Take the guesswork out of preparing for NSFAS. Find clear application guidance, understand which documents to prepare and keep important deadlines in view as you plan your next step.</p>
+            <p class="hero-description" id="hero-description-6" aria-hidden="true">Wondering where your marks could take you? Calculate your APS, explore possible study options and see where a stronger subject mark could open more choices. Start with what you know today.</p>
+            <p class="hero-description" id="hero-description-7" aria-hidden="true">There is more than one way forward after school. Explore bursaries, learnerships and internships alongside possible courses, so you can plan a route that fits your interests and next steps.</p>
+            <p class="hero-description" id="hero-description-8" aria-hidden="true">The subjects you choose can shape what comes next. Connect your interests to possible careers, understand subject requirements and make your Grade 10 choices with a clearer view of the future.</p>
+            <p class="hero-description" id="hero-description-9" aria-hidden="true">Your learning journey should fit into your life. Access study support, APS tools and opportunities from your phone, track your goals and celebrate progress as you prepare for what comes next.</p>
+          </div>
+          <div class="hero-slideshow-controls" hidden>
+            <div class="hero-slideshow-dots" role="group" aria-label="Choose an introduction message">
+              <button type="button" class="hero-slideshow-dot is-active" data-hero-slide="0" aria-label="Show message 1: APS, courses and funding" aria-controls="hero-descriptions" aria-current="true"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="1" aria-label="Show message 2: Your marks and your plan" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="2" aria-label="Show message 3: Bursary opportunities" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="3" aria-label="Show message 4: Study help and exam practice" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="4" aria-label="Show message 5: Preparing for NSFAS" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="5" aria-label="Show message 6: Explore your APS options" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="6" aria-label="Show message 7: Routes after school" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="7" aria-label="Show message 8: Grade 10 subject choices" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+              <button type="button" class="hero-slideshow-dot" data-hero-slide="8" aria-label="Show message 9: Learning on your phone" aria-controls="hero-descriptions"><span aria-hidden="true"></span></button>
+            </div>
+            <button class="rotation-toggle hero-slideshow-toggle" id="headline-pause" type="button" aria-pressed="false" aria-controls="hero-descriptions">Pause slides</button>
+          </div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#how-it-works">Explore EduRance</a>
             <a class="btn btn-secondary" href="install.html">Install the app</a>
@@ -410,21 +434,7 @@
 })();
 </script>
 <script src="assets/stats.js" defer></script>
-<script>
-(function(){
-  var h=document.querySelector('.hero-rotator'); if(!h) return;
-  var items=[].slice.call(h.querySelectorAll('.hl')), i=0, t, paused=false, toggle=document.getElementById('headline-pause');
-  function fit(){ var m=0; items.forEach(function(el){ el.style.position='static'; m=Math.max(m,el.offsetHeight); el.style.position=''; }); h.style.minHeight=m+'px'; }
-  function show(n){ items[i].classList.remove('is-active'); items[i].setAttribute('aria-hidden','true'); i=(n+items.length)%items.length; items[i].classList.add('is-active'); items[i].setAttribute('aria-hidden','false'); h.setAttribute('aria-label',items[i].textContent.trim()); }
-  function start(){ stop(); if(paused || document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; t=setInterval(function(){ show(i+1); },4500); }
-  function stop(){ if(t) clearInterval(t); }
-  if(toggle) toggle.addEventListener('click',function(){ paused=!paused; toggle.setAttribute('aria-pressed',String(paused)); toggle.textContent=paused?'Resume headlines':'Pause headlines'; paused?stop():start(); });
-  h.addEventListener('mouseenter',stop); h.addEventListener('mouseleave',start);
-  document.addEventListener('visibilitychange',function(){ document.hidden?stop():start(); });
-  fit(); window.addEventListener('resize',fit); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
-  start();
-})();
-</script>
+<script src="assets/hero-slideshow.js?v=20261205-1" defer></script>
 <script src="assets/mobile-menu.js" defer></script>
 <script src="assets/learner-stories.js?v=20261204-fullscreen2" defer></script>
 </body></html>
